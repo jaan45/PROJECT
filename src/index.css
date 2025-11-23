@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Wrap your custom styles inside class selectors */
+
+.mobile-frame {
+  @apply w-full max-w-xs bg-white rounded-2xl shadow-lg p-8;
+}
+
+.switcher-btn {
+  @apply px-4 py-1;
+}
+
+.switcher-selected {
+  @apply bg-blue-600 text-white;
+}
+
+.switcher-unselected {
+  @apply bg-gray-100 border;
+}
+
+.ui-btn {
+  @apply w-full bg-blue-600 text-white py-2 rounded hover:bg-blue-700 transition font-bold;
+}
+
+.ui-btn-secondary {
+  @apply w-full bg-gray-200 text-blue-700 py-2 rounded hover:bg-blue-300 transition font-bold;
+}
+
+.status-btn {
+  @apply w-full bg-gray-200 py-4 rounded font-semibold text-lg;
+}
+
+.section-title {
+  @apply text-xl font-bold mb-3;
+}
+
+.img-placeholder {
+  @apply w-28 h-28 bg-gray-200 rounded-md flex items-center justify-center mb-4;
+}
+
+/* Optionally add input file focus style here if needed */
+input[type="file"]:focus {
+  @apply outline-none ring-2 ring-blue-600 ring-offset-2;
+}
